@@ -1,11 +1,11 @@
-# Template de loja e-commerce (React 19 + Tailwind CSS 4)
+# Template de Loja e-commerce (React 19 + Tailwind CSS 4)
 
 [Read in English](./README.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 ![Free](https://img.shields.io/badge/price-free-brightgreen)
 
-Uma loja online voltada ao cliente final, construída com React 19, TypeScript, Vite 6 e Tailwind CSS v4. Ela cobre o fluxo completo de compra de um front-end de e-commerce: navegação no catálogo com filtros, páginas de produto com variações e avaliações, carrinho com cupom, checkout multi-step e área de conta do cliente para acompanhar pedidos. Todo o conteúdo é dado mockado em arquivos TypeScript, então o projeto roda sem backend.
+Uma Loja online voltada ao cliente final, construída com React 19, TypeScript, Vite 6 e Tailwind CSS v4. Ela cobre o fluxo completo de compra de um front-end de e-commerce: navegação no catálogo com filtros, páginas de produto com variações e avaliações, carrinho com cupom, checkout multi-step e área de conta do cliente para acompanhar pedidos. Todo o conteúdo é dado mockado em arquivos TypeScript, então o projeto roda sem backend.
 
 ## Views incluídas
 
@@ -20,7 +20,7 @@ Uma loja online voltada ao cliente final, construída com React 19, TypeScript, 
 - Checkout (`/checkout`): formulário multi-step com Formik e Yup, exige login
 - Pedido confirmado (`/pedido/confirmado`): resumo exibido após o checkout
 - Sobre (`/sobre`) e Contato (`/contato`): páginas institucionais
-- Login (`/login`) e Registro (`/registro`): páginas de auth standalone, sem o chrome da loja
+- Login (`/login`) e Registro (`/registro`): páginas de auth standalone, sem o chrome da Loja
 - Conta (`/conta`): visão geral, pedidos com timeline de status, endereços e favoritos (4 subpáginas protegidas por auth)
 - Não encontrado: 404 catch-all
 

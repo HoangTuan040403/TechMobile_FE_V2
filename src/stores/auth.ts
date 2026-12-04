@@ -23,7 +23,7 @@ export interface User {
 }
 
 /** Suggested demo account shown on the login screen. Any email/password works. */
-export const DEMO_CREDENTIALS = { email: 'admin@loja.com', password: 'demo123' }
+export const DEMO_CREDENTIALS = { email: 'admin@Loja.com', password: 'demo123' }
 
 const DEFAULT_ADDRESS: Address = {
   id: 1,

@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { categories } from '@/data/categories'
 import { useUiStore } from '@/stores/ui'
 import IconBase from '@/components/ui/IconBase'
+import logo from '@/assets/logo/logo.png'
 
 const SUPPORT_LINKS = ['footer.help', 'footer.shipping', 'footer.returns', 'footer.faq']
 const COMPANY_LINKS = ['common.about', 'footer.careers', 'footer.press', 'footer.privacy', 'footer.terms']
@@ -28,9 +29,11 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-8 md:grid-cols-5">
           <div className="col-span-2">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500 text-lg font-bold text-white shadow-theme-md">
-                L
-              </span>
+              <img
+                src={logo}
+                alt={t('brand')}
+                className="h-9 w-9 object-contain"
+              />
               <span className="text-lg font-bold text-heading">{t('brand')}</span>
             </div>
             <p className="mt-4 max-w-xs text-sm text-muted">{t('footer.tagline')}</p>

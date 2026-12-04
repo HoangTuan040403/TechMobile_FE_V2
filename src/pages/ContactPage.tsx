@@ -21,7 +21,7 @@ export default function ContactPage() {
   })
 
   const info = [
-    { icon: 'mail', label: t('contact.email'), value: 'contato@loja.com' },
+    { icon: 'mail', label: t('contact.email'), value: 'contato@Loja.com' },
     { icon: 'phone', label: t('contact.phone'), value: '+55 11 4000-0000' },
     { icon: 'map-pin', label: t('contact.address'), value: t('contact.addressValue') },
     { icon: 'clock', label: t('contact.hours'), value: t('contact.hoursValue') },

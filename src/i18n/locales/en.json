@@ -1,5 +1,5 @@
 {
-  "brand": "Loja",
+  "brand": "Tech Mobile",
   "common": {
     "search": "Search",
     "searchPlaceholder": "Search products, brands...",
@@ -150,7 +150,7 @@
     "couponApply": "Apply",
     "couponApplied": "Coupon {{code}} applied!",
     "couponInvalid": "Invalid coupon",
-    "couponHint": "Try: DEMO10 or LOJA20",
+    "couponHint": "Try: DEMO10 or Loja20",
     "discount": "Discount",
     "shipping": "Shipping",
     "shippingFree": "Free",

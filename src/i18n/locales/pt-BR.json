@@ -1,5 +1,5 @@
 {
-  "brand": "Loja",
+  "brand": "Tech Mobile",
   "common": {
     "search": "Buscar",
     "searchPlaceholder": "Buscar produtos, marcas...",
@@ -150,7 +150,7 @@
     "couponApply": "Aplicar",
     "couponApplied": "Cupom {{code}} aplicado!",
     "couponInvalid": "Cupom inválido",
-    "couponHint": "Experimente: DEMO10 ou LOJA20",
+    "couponHint": "Experimente: DEMO10 ou Loja20",
     "discount": "Desconto",
     "shipping": "Frete",
     "shippingFree": "Grátis",
@@ -337,7 +337,7 @@
     "hoursValue": "Seg a Sex, 9h às 18h"
   },
   "footer": {
-    "tagline": "Sua loja online de confiança. Produtos selecionados com entrega rápida e segura.",
+    "tagline": "Sua Loja online de confiança. Produtos selecionados com entrega rápida e segura.",
     "shop": "Comprar",
     "support": "Suporte",
     "company": "Empresa",
@@ -357,7 +357,7 @@
   "notFound": {
     "title": "Página não encontrada",
     "subtitle": "A página que você procura não existe ou foi movida.",
-    "cta": "Voltar para a loja"
+    "cta": "Voltar para a Loja"
   },
   "breadcrumb": {
     "home": "Início"

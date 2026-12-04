@@ -8,6 +8,7 @@ import { useAuthStore } from '@/stores/auth'
 import { useUiStore } from '@/stores/ui'
 import IconBase from '@/components/ui/IconBase'
 import LanguageSwitcher from '@/components/ui/LanguageSwitcher'
+import logo from '@/assets/logo/logo.png'
 
 export default function Navbar() {
   const { t } = useTranslation()
@@ -63,10 +64,14 @@ export default function Navbar() {
         </button>
 
         <Link to="/" className="flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500 text-lg font-bold text-white shadow-theme-md">
-            L
+          <img
+            src={logo}
+            alt={t('brand')}
+            className="h-9 w-9 object-contain"
+          />
+          <span className="hidden text-lg font-bold text-heading sm:block">
+            {t('brand')}
           </span>
-          <span className="hidden text-lg font-bold text-heading sm:block">{t('brand')}</span>
         </Link>
 
         {/* search */}

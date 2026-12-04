@@ -23,7 +23,7 @@ export interface Coupon {
 /** Demo coupons. A converter should keep these visible in the cart help text. */
 export const COUPONS: Record<string, Coupon> = {
   DEMO10: { code: 'DEMO10', percent: 0.1 },
-  LOJA20: { code: 'LOJA20', percent: 0.2 },
+  Loja20: { code: 'Loja20', percent: 0.2 },
 }
 
 const FREE_SHIPPING_THRESHOLD = 299

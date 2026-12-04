@@ -47,7 +47,7 @@ export default function App() {
 
   useEffect(() => {
     applyTheme()
-    document.title = 'Loja — E-commerce Template'
+    document.title = 'Tech Mobile — E-commerce Template'
   }, [applyTheme])
 
   return (
