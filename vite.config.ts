@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { resolve } from 'path'
+import { env } from 'process'
 
 export default defineConfig({
   plugins: [
@@ -49,4 +50,13 @@ export default defineConfig({
     },
   },
   esbuild: { legalComments: 'none', drop: ['console', 'debugger'] },
+
+  server: {
+    proxy: {
+      '/api': {
+        target: env.API_PROXY_TARGET || 'http://localhost:3000',
+        changeOrigin: true,
+      },
+    },
+  },
 })
