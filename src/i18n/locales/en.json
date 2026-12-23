@@ -48,12 +48,30 @@
     "new": "New arrivals"
   },
   "categories": {
-    "eletronicos": { "name": "Electronics", "desc": "Gadgets and devices" },
-    "moda": { "name": "Fashion", "desc": "Clothing and accessories" },
-    "casa": { "name": "Home & Decor", "desc": "Everything for your home" },
-    "esportes": { "name": "Sports", "desc": "Fitness and outdoor" },
-    "beleza": { "name": "Beauty", "desc": "Care and cosmetics" },
-    "acessorios": { "name": "Accessories", "desc": "Add-ons and more" }
+    "eletronicos": {
+      "name": "Electronics",
+      "desc": "Gadgets and devices"
+    },
+    "moda": {
+      "name": "Fashion",
+      "desc": "Clothing and accessories"
+    },
+    "casa": {
+      "name": "Home & Decor",
+      "desc": "Everything for your home"
+    },
+    "esportes": {
+      "name": "Sports",
+      "desc": "Fitness and outdoor"
+    },
+    "beleza": {
+      "name": "Beauty",
+      "desc": "Care and cosmetics"
+    },
+    "acessorios": {
+      "name": "Accessories",
+      "desc": "Add-ons and more"
+    }
   },
   "home": {
     "heroBadge": "2026 Collection",
@@ -278,6 +296,7 @@
     "registerTitle": "Create your account",
     "registerSubtitle": "Sign up in seconds",
     "name": "Full name",
+    "phone": "Phone",
     "email": "Email",
     "password": "Password",
     "confirmPassword": "Confirm password",
@@ -293,8 +312,22 @@
     "demoHint": "or use any email and password",
     "loginError": "Couldn't sign in. Check your details.",
     "loginSuccess": "Signed in successfully",
-    "registerSuccess": "Account created successfully",
-    "passwordMismatch": "Passwords don't match"
+    "passwordMismatch": "Passwords don't match",
+    "registerSuccess": "Account created. Please check your email to verify your account.",
+    "registerError": "Couldn't create your account. Please try again.",
+    "verifyTitle": "Email verification",
+    "verify_loading": "Verifying...",
+    "verify_success": "Your email has been verified. You can sign in now.",
+    "verify_error": "This verification link is invalid or has expired.",
+    "resendCta": "Resend verification email",
+    "resending": "Sending...",
+    "resendSuccess": "Verification email sent. Please check your inbox.",
+    "resendError": "Couldn't send the email. Please try again.",
+    "namePlaceholder": "Enter your full name",
+    "emailPlaceholder": "you@example.com",
+    "phonePlaceholder": "Enter your phone number (optional)",
+    "passwordPlaceholder": "Enter your password",
+    "confirmPasswordPlaceholder": "Re-enter your password"
   },
   "about": {
     "title": "About Loja",

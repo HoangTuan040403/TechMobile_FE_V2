@@ -3,6 +3,7 @@ import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import StoreLayout from '@/components/layout/StoreLayout'
 import { useUiStore } from '@/stores/ui'
 import { useAuthStore } from '@/stores/auth'
+import ToastStack from './components/ui/ToastStack'
 
 // Route-level code splitting — each page is its own chunk.
 const HomePage = lazy(() => import('@/pages/HomePage'))
@@ -18,6 +19,7 @@ const ContactPage = lazy(() => import('@/pages/ContactPage'))
 const LoginPage = lazy(() => import('@/pages/LoginPage'))
 const RegisterPage = lazy(() => import('@/pages/RegisterPage'))
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'))
+const VerifyEmailPage = lazy(() => import('@/pages/VerifyEmailPage'))
 
 const AccountLayout = lazy(() => import('@/pages/account/AccountLayout'))
 const AccountOverviewPage = lazy(() => import('@/pages/account/AccountOverviewPage'))
@@ -51,49 +53,54 @@ export default function App() {
   }, [applyTheme])
 
   return (
-    <Suspense fallback={<PageLoader />}>
-      <Routes>
-        <Route element={<StoreLayout />}>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/produtos" element={<CatalogPage />} />
-          <Route path="/categoria/:slug" element={<CategoryPage />} />
-          <Route path="/busca" element={<SearchPage />} />
-          <Route path="/produto/:slug" element={<ProductPage />} />
-          <Route path="/carrinho" element={<CartPage />} />
-          <Route path="/pedido/confirmado" element={<OrderConfirmedPage />} />
-          <Route path="/sobre" element={<AboutPage />} />
-          <Route path="/contato" element={<ContactPage />} />
+    <>
+      <Suspense fallback={<PageLoader />}>
+        <Routes>
+          <Route element={<StoreLayout />}>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/produtos" element={<CatalogPage />} />
+            <Route path="/categoria/:slug" element={<CategoryPage />} />
+            <Route path="/busca" element={<SearchPage />} />
+            <Route path="/produto/:slug" element={<ProductPage />} />
+            <Route path="/carrinho" element={<CartPage />} />
+            <Route path="/pedido/confirmado" element={<OrderConfirmedPage />} />
+            <Route path="/sobre" element={<AboutPage />} />
+            <Route path="/contato" element={<ContactPage />} />
 
-          {/* Auth-guarded */}
-          <Route
-            path="/checkout"
-            element={
-              <RequireAuth>
-                <CheckoutPage />
-              </RequireAuth>
-            }
-          />
-          <Route
-            path="/conta"
-            element={
-              <RequireAuth>
-                <AccountLayout />
-              </RequireAuth>
-            }
-          >
-            <Route index element={<AccountOverviewPage />} />
-            <Route path="pedidos" element={<AccountOrdersPage />} />
-            <Route path="enderecos" element={<AccountAddressesPage />} />
-            <Route path="favoritos" element={<AccountWishlistPage />} />
+            {/* Auth-guarded */}
+            <Route
+              path="/checkout"
+              element={
+                <RequireAuth>
+                  <CheckoutPage />
+                </RequireAuth>
+              }
+            />
+            <Route
+              path="/conta"
+              element={
+                <RequireAuth>
+                  <AccountLayout />
+                </RequireAuth>
+              }
+            >
+              <Route index element={<AccountOverviewPage />} />
+              <Route path="pedidos" element={<AccountOrdersPage />} />
+              <Route path="enderecos" element={<AccountAddressesPage />} />
+              <Route path="favoritos" element={<AccountWishlistPage />} />
+            </Route>
+
+            <Route path="*" element={<NotFoundPage />} />
           </Route>
 
-          <Route path="*" element={<NotFoundPage />} />
-        </Route>
+          {/* Standalone (no store chrome) */}
+          <Route path="/login" element={<LoginPage />} />
+          <Route path="/registro" element={<RegisterPage />} />
+          <Route path="/verify-email" element={<VerifyEmailPage />} />
+        </Routes>
+      </Suspense>
 
-        {/* Standalone (no store chrome) */}
-        <Route path="/login" element={<LoginPage />} />
-        <Route path="/registro" element={<RegisterPage />} />
-      </Routes>
-    </Suspense>
+      <ToastStack />
+    </>
   )
 }

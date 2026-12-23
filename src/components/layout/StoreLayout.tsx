@@ -3,7 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom'
 import Navbar from './Navbar'
 import Footer from './Footer'
 import CartDrawer from '@/components/cart/CartDrawer'
-import ToastStack from '@/components/ui/ToastStack'
+// import ToastStack from '@/components/ui/ToastStack'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -23,7 +23,7 @@ export default function StoreLayout() {
       </main>
       <Footer />
       <CartDrawer />
-      <ToastStack />
+      {/* <ToastStack /> */}
     </div>
   )
 }

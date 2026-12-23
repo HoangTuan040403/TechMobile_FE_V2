@@ -4,3 +4,7 @@ dist
 *.local
 .vite
 *.tsbuildinfo
+# Environment variables
+.env
+.env.*
+!.env.example
